@@ -69,9 +69,6 @@ class MainActivity : ComponentActivity() {
 
     private fun launchCamera() {
         val photoDir = File(cacheDir, "camera_photos")
-        if (photoDir.exists()) {
-            photoDir.listFiles()?.forEach { it.delete() }
-        }
         photoDir.mkdirs()
 
         val photoFile = File(photoDir, "camera_photo_${System.currentTimeMillis()}.jpg")
