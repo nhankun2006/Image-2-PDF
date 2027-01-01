@@ -2,18 +2,11 @@
 
 A lightweight, 100% offline Android app built with **Kotlin + Jetpack Compose** and a custom Java PDF engine (`PdfProcessor` / `JpegToPdfWriter`). All image processing and PDF generation happen directly on-device with zero internet permission, zero ads, and zero cloud uploads.
 
-## ✨ Features
+## 📋 Prerequisites
 
-- **Multi-image selection** from gallery (`ActivityResultContracts.GetMultipleContents`)
-- **Camera capture** via system camera + `FileProvider`
-- **Reorder & rotate** (90° rotation applied both in preview and in the generated PDF)
-- **PDF output configuration**
-  - Page Size: A4, Letter, Fit Image
-  - Orientation: Portrait, Landscape
-  - Compression: Origin (zero-decode raw JPEG passthrough when unrotated) or Decompress (Android `PdfDocument`)
-  - Quality: Low, Medium, High (for Decompress mode)
-- **Native share sheet** to save, send, or print the generated PDF
-- **Adaptive light/dark theme**
+- **JDK 17+**
+- **Android SDK** (API 35) with `ANDROID_HOME` configured
+- **ADB** (optional, for installing onto a USB-connected device)
 
 ## 🛠 Tech Stack
 
@@ -26,11 +19,6 @@ A lightweight, 100% offline Android app built with **Kotlin + Jetpack Compose** 
 | Build | Gradle 8.9 + AGP 8.7.3 + R8 shrinking |
 
 ## 🚀 Build & Install
-
-### Prerequisites
-
-- **JDK 17+**
-- **Android SDK** (API 35) with `ANDROID_HOME` configured
 
 ### Build Release APK
 
